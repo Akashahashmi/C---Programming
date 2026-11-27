@@ -29,9 +29,10 @@ Files:
 ### 3. Loops
 Practised `for`, `while`, and `do-while` loops to repeat operations.
 
-**Example:** Calculate the sum of the digits of a number.
-
-File: `03-loops/sum_digits.c`
+Programs:
+- [Sum of Digits](03-loops/sum_digits.c) — calculate the sum of a number's digits.
+- [Prime Numbers in a Range](03-loops/prime_numbers.c) — display prime numbers between a starting and ending number.
+- [Factorial](03-loops/factorial.c) — calculate the factorial of a non-negative number.
 
 ### 4. Functions
 Learned how to define and call functions, pass arguments, and return values.
@@ -41,11 +42,11 @@ Learned how to define and call functions, pass arguments, and return values.
 File: `04-functions/square_function.c`
 
 ### 5. Arrays
-Started practising arrays and accessing multiple elements using loops.
+Practised storing multiple values in arrays and accessing elements using loops.
 
-**Example:** Store five numbers in an array and calculate their sum.
-
-File: `05-arrays/array_sum.c`
+Programs:
+- [Array Sum](05-arrays/array_sum.c) — store numbers in an array and calculate their sum.
+- [Count Even and Odd Numbers](05-arrays/count_even_odd.c) — count how many array elements are even and how many are odd.
 
 ## 🛠️ Projects
 
